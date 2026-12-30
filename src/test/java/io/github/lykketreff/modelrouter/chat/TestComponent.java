@@ -1,4 +1,4 @@
-package io.github.loongmain.modelrouter.chat;
+package io.github.lykketreff.modelrouter.chat;
 
 /**
  * 用于验证 component.bean 引用路径的测试组件。

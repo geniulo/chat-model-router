@@ -1,6 +1,6 @@
-package io.github.loongmain.modelrouter.chat;
+package io.github.lykketreff.modelrouter.chat;
 
-import io.github.loongmain.modelrouter.chat.config.ChatModelRouterProperties;
+import io.github.lykketreff.modelrouter.chat.config.ChatModelRouterProperties;
 import io.agentscope.core.model.Model;
 import io.agentscope.core.model.ModelRegistry;
 import org.springframework.boot.autoconfigure.AutoConfiguration;

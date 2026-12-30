@@ -1,6 +1,6 @@
-package io.github.loongmain.modelrouter.chat;
+package io.github.lykketreff.modelrouter.chat;
 
-import io.github.loongmain.modelrouter.chat.config.ChatModelRouterProperties.ComponentConfig;
+import io.github.lykketreff.modelrouter.chat.config.ChatModelRouterProperties.ComponentConfig;
 
 import java.util.List;
 import java.util.Map;

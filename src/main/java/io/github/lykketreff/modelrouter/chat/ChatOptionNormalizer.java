@@ -1,4 +1,4 @@
-package io.github.loongmain.modelrouter.chat;
+package io.github.lykketreff.modelrouter.chat;
 
 import java.util.ArrayList;
 import java.util.Collection;

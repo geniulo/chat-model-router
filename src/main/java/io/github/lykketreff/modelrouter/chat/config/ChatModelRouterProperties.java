@@ -1,4 +1,4 @@
-package io.github.loongmain.modelrouter.chat.config;
+package io.github.lykketreff.modelrouter.chat.config;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
@@ -38,7 +38,7 @@ import java.util.Map;
  * {@code options} 按 key 合并，模型级优先；{@code components} 按组件类型合并，模型级优先。
  * {@code base-url} 与 {@code api-key} 是厂商级配置，同一厂商的模型共享。
  */
-@ConfigurationProperties(prefix = "loongmain.model-router.chat", ignoreUnknownFields = false)
+@ConfigurationProperties(prefix = "lykke.model-router.chat", ignoreUnknownFields = false)
 public class ChatModelRouterProperties {
 
     /**

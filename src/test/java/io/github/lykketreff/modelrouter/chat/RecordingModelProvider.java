@@ -1,4 +1,4 @@
-package io.github.loongmain.modelrouter.chat;
+package io.github.lykketreff.modelrouter.chat;
 
 import io.agentscope.core.message.Msg;
 import io.agentscope.core.model.ChatResponse;

@@ -1,9 +1,9 @@
-package io.github.loongmain.modelrouter.chat;
+package io.github.lykketreff.modelrouter.chat;
 
-import io.github.loongmain.modelrouter.chat.config.ChatModelRouterProperties;
-import io.github.loongmain.modelrouter.chat.config.ChatModelRouterProperties.ComponentConfig;
-import io.github.loongmain.modelrouter.chat.config.ChatModelRouterProperties.ModelConfig;
-import io.github.loongmain.modelrouter.chat.config.ChatModelRouterProperties.ProviderConfig;
+import io.github.lykketreff.modelrouter.chat.config.ChatModelRouterProperties;
+import io.github.lykketreff.modelrouter.chat.config.ChatModelRouterProperties.ComponentConfig;
+import io.github.lykketreff.modelrouter.chat.config.ChatModelRouterProperties.ModelConfig;
+import io.github.lykketreff.modelrouter.chat.config.ChatModelRouterProperties.ProviderConfig;
 import io.agentscope.core.model.Model;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
