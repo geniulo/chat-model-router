@@ -17,7 +17,7 @@
 
     <name>chat-model-router</name>
     <description>Configuration-driven multi-provider AgentScope chat model starter</description>
-    <url>https://github.com/loongmain/chat-model-router</url>
+    <url>https://github.com/lykketreff/chat-model-router</url>
 
     <licenses>
         <license>
@@ -36,9 +36,9 @@
     </developers>
 
     <scm>
-        <connection>scm:git:https://github.com/loongmain/chat-model-router.git</connection>
-        <developerConnection>scm:git:ssh://git@github.com/loongmain/chat-model-router.git</developerConnection>
-        <url>https://github.com/loongmain/chat-model-router</url>
+        <connection>scm:git:https://github.com/lykketreff/chat-model-router.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/lykketreff/chat-model-router.git</developerConnection>
+        <url>https://github.com/lykketreff/chat-model-router</url>
     </scm>
 
     <dependencies>

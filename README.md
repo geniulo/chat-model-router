@@ -1,13 +1,13 @@
 # chat-model-router
 
 基于 **Spring Boot 4.2.0** 与 **AgentScope Java 2.0.5** 的 Chat 模型 Starter。
-通过 `loongmain.model-router.chat.*` 配置多个厂商、多个模型，业务代码只依赖
+通过 `lykke.model-router.chat.*` 配置多个厂商、多个模型，业务代码只依赖
 `ChatModelRouter`，按「厂商 key + 模型别名」获取 AgentScope `Model`。
 
 本项目的版本由父项目 `agent-starter-parent` 管理：
 Spring Boot 4.2.0、AgentScope 2.0.5，以及 `chat-model-router` 自身的发版版本。
 父项目和本项目是两个独立项目，父项目不是本项目的聚合工程。
-Java 包名为 `io.github.loongmain.modelrouter.chat`。
+Java 包名为 `io.github.lykketreff.modelrouter.chat`。
 当前版本为 `0.1.0-SNAPSHOT`，先发布到 Central Portal snapshot 仓库验证，通过后再发布 `0.1.0`。
 
 ## 依赖
@@ -30,9 +30,9 @@ Java 包名为 `io.github.loongmain.modelrouter.chat`。
 <dependencyManagement>
     <dependencies>
         <dependency>
-            <groupId>io.github.loongmain</groupId>
+            <groupId>io.github.lykketreff</groupId>
             <artifactId>agent-starter-parent</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>0.1.1</version>
             <type>pom</type>
             <scope>import</scope>
         </dependency>
@@ -40,7 +40,7 @@ Java 包名为 `io.github.loongmain.modelrouter.chat`。
 </dependencyManagement>
 
 <dependency>
-    <groupId>io.github.loongmain</groupId>
+    <groupId>io.github.lykketreff</groupId>
     <artifactId>chat-model-router</artifactId>
 </dependency>
 ```
@@ -66,7 +66,7 @@ Starter 自带以下 AgentScope Provider 扩展：
 ## 配置结构
 
 ```yaml
-loongmain:
+lykke:
   model-router:
     chat:
       default-provider: deepseek
