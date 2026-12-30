@@ -7,7 +7,7 @@
 # 4) 温度、maxTokens 等生成参数放在 GenerateOptions 组件中（见 components）；
 # 5) protocol 指定 AgentScope Provider，OpenAI 兼容中转厂商配 protocol: openai。
 # ============================================================================
-loongmain:
+lykke:
   model-router:
     chat:
       default-provider: deepseek
